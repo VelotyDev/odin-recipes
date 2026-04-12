@@ -1,0 +1,45 @@
+a:link {color:#B0E4CC;}    
+a:visited {color:#B0E4CC;} 
+a:hover {color:#ffffff;}   
+a:active {color:#B0E4CC;}
+
+body {
+    background-color: #091413;
+    color: #B0E4CC;
+    text-align: center;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    text-align: center;
+}
+
+.box {
+    background-color: #285A48;
+    padding: 16px;
+    border: 5px solid #408A71;
+}
+
+h1 {
+    text-decoration: underline;
+}
+
+h2 {
+    font-weight: 100;
+    font-size: 24px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+ul {
+    background-color: #285A48;
+    text-align: left;
+    margin: 0px auto;
+    padding: 16px 30px;
+    width: fit-content;
+    font-weight: bold;
+    font-family: Helvetica, Arial;
+    border: 5px solid #408A71;
+}
